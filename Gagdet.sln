@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gagdet", "Gagdet.csproj", "{B5176BF2-B605-8AD2-D3CF-0CAD25AAC202}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5176BF2-B605-8AD2-D3CF-0CAD25AAC202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5176BF2-B605-8AD2-D3CF-0CAD25AAC202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5176BF2-B605-8AD2-D3CF-0CAD25AAC202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5176BF2-B605-8AD2-D3CF-0CAD25AAC202}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31AD96BE-E9EE-4AA4-B4A8-8AAA7117283C}
+	EndGlobalSection
+EndGlobal
